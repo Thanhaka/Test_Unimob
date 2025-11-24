@@ -1,0 +1,279 @@
+
+Farm_Yard.png
+size: 700,700
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Face_Dumbfounded
+  rotate: false
+  xy: 552, 307
+  size: 119, 122
+  orig: 119, 122
+  offset: 0, 0
+  index: -1
+Face_Lam_viec_nang
+  rotate: false
+  xy: 521, 431
+  size: 118, 107
+  orig: 118, 108
+  offset: 0, 0
+  index: -1
+Face_Normal
+  rotate: false
+  xy: 443, 69
+  size: 119, 106
+  orig: 119, 106
+  offset: 0, 0
+  index: -1
+Face_Normal_O
+  rotate: true
+  xy: 443, 177
+  size: 119, 114
+  orig: 119, 114
+  offset: 0, 0
+  index: -1
+Face_Normal_Red
+  rotate: true
+  xy: 166, 17
+  size: 118, 93
+  orig: 118, 93
+  offset: 0, 0
+  index: -1
+Face_Smile
+  rotate: true
+  xy: 559, 186
+  size: 119, 115
+  orig: 119, 116
+  offset: 0, 1
+  index: -1
+Far_Hat
+  rotate: false
+  xy: 2, 258
+  size: 262, 170
+  orig: 262, 170
+  offset: 0, 0
+  index: -1
+Far_Hat_Bot
+  rotate: false
+  xy: 2, 137
+  size: 263, 119
+  orig: 263, 120
+  offset: 0, 1
+  index: -1
+Far_L_Foot
+  rotate: false
+  xy: 2, 2
+  size: 16, 19
+  orig: 19, 19
+  offset: 3, 0
+  index: -1
+Far_L_Foot_Shadow
+  rotate: false
+  xy: 616, 39
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+Far_L_Leg
+  rotate: false
+  xy: 675, 454
+  size: 17, 29
+  orig: 17, 29
+  offset: 0, 0
+  index: -1
+Far_L_Leg_Shadow
+  rotate: false
+  xy: 585, 29
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+Far_Sickle
+  rotate: true
+  xy: 442, 298
+  size: 131, 108
+  orig: 131, 108
+  offset: 0, 0
+  index: -1
+Head
+  rotate: true
+  xy: 266, 262
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+Head_Red
+  rotate: true
+  xy: 267, 94
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+L_Angry
+  rotate: false
+  xy: 42, 6
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+L_Ear
+  rotate: false
+  xy: 350, 25
+  size: 82, 67
+  orig: 92, 67
+  offset: 0, 0
+  index: -1
+L_Ear_Red
+  rotate: false
+  xy: 261, 25
+  size: 87, 67
+  orig: 97, 67
+  offset: 0, 0
+  index: -1
+L_Eye_Black
+  rotate: true
+  xy: 673, 511
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+L_Eye_Black_Min
+  rotate: false
+  xy: 72, 8
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Mouth_Red
+  rotate: false
+  xy: 646, 537
+  size: 52, 38
+  orig: 53, 38
+  offset: 0, 0
+  index: -1
+R_Angry
+  rotate: true
+  xy: 20, 3
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+R_Ear
+  rotate: false
+  xy: 564, 118
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+R_Ear_Red
+  rotate: false
+  xy: 622, 118
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+R_Eye_Black
+  rotate: true
+  xy: 673, 485
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+R_Eye_Black_Min
+  rotate: false
+  xy: 57, 7
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+Ya_Body
+  rotate: false
+  xy: 594, 577
+  size: 100, 121
+  orig: 100, 122
+  offset: 0, 0
+  index: -1
+Ya_Grass
+  rotate: false
+  xy: 336, 431
+  size: 183, 107
+  orig: 183, 107
+  offset: 0, 0
+  index: -1
+Ya_Grass_Water
+  rotate: false
+  xy: 2, 23
+  size: 162, 112
+  orig: 162, 112
+  offset: 0, 0
+  index: -1
+Ya_L_Arm
+  rotate: true
+  xy: 594, 543
+  size: 32, 50
+  orig: 32, 50
+  offset: 0, 0
+  index: -1
+Ya_L_Arm_Shadow
+  rotate: true
+  xy: 564, 72
+  size: 44, 62
+  orig: 45, 62
+  offset: 0, 0
+  index: -1
+Ya_L_Shoulder
+  rotate: false
+  xy: 555, 24
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+Ya_L_Shoulder_Shadow
+  rotate: true
+  xy: 628, 76
+  size: 40, 55
+  orig: 41, 55
+  offset: 0, 0
+  index: -1
+Ya_R_Arm
+  rotate: false
+  xy: 641, 485
+  size: 30, 50
+  orig: 32, 52
+  offset: 1, 1
+  index: -1
+Ya_R_Arm_Shadow
+  rotate: true
+  xy: 434, 24
+  size: 43, 63
+  orig: 43, 63
+  offset: 0, 0
+  index: -1
+Ya_R_Shoulder
+  rotate: false
+  xy: 641, 441
+  size: 32, 42
+  orig: 32, 42
+  offset: 0, 0
+  index: -1
+Ya_R_Shoulder_Shadow
+  rotate: true
+  xy: 499, 23
+  size: 44, 54
+  orig: 45, 54
+  offset: 1, 0
+  index: -1
+Ya_Sleep
+  rotate: false
+  xy: 2, 430
+  size: 332, 268
+  orig: 332, 268
+  offset: 0, 0
+  index: -1
+Ya_Water_Hat
+  rotate: false
+  xy: 336, 540
+  size: 256, 158
+  orig: 256, 158
+  offset: 0, 0
+  index: -1

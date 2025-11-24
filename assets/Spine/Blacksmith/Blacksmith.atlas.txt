@@ -1,0 +1,293 @@
+
+Blacksmith.png
+size: 539,539
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 7
+  size: 100, 126
+  orig: 100, 127
+  offset: 0, 0
+  index: -1
+Charcoal
+  rotate: true
+  xy: 433, 274
+  size: 88, 86
+  orig: 88, 86
+  offset: 0, 0
+  index: -1
+Cut_R_Arm_Shadow
+  rotate: true
+  xy: 150, 5
+  size: 43, 63
+  orig: 43, 63
+  offset: 0, 0
+  index: -1
+Cut_R_Shoulder_Shadow
+  rotate: false
+  xy: 104, 24
+  size: 44, 54
+  orig: 45, 54
+  offset: 1, 0
+  index: -1
+Face_Choang
+  rotate: true
+  xy: 407, 157
+  size: 79, 101
+  orig: 80, 102
+  offset: 1, 1
+  index: -1
+Face_Choang_L_Eye
+  rotate: true
+  xy: 110, 200
+  size: 54, 53
+  orig: 55, 53
+  offset: 1, 0
+  index: -1
+Face_Choang_R_Eye
+  rotate: true
+  xy: 110, 144
+  size: 54, 52
+  orig: 54, 52
+  offset: 0, 0
+  index: -1
+Face_Hoang_so
+  rotate: false
+  xy: 312, 238
+  size: 119, 123
+  orig: 119, 123
+  offset: 0, 0
+  index: -1
+Face_Lam_viec_nang
+  rotate: true
+  xy: 170, 139
+  size: 118, 107
+  orig: 118, 108
+  offset: 0, 0
+  index: -1
+Face_Nhan
+  rotate: false
+  xy: 156, 50
+  size: 118, 87
+  orig: 118, 88
+  offset: 0, 0
+  index: -1
+Face_Normal
+  rotate: true
+  xy: 2, 135
+  size: 119, 106
+  orig: 119, 106
+  offset: 0, 0
+  index: -1
+Face_Normal_Red
+  rotate: true
+  xy: 312, 118
+  size: 118, 93
+  orig: 118, 93
+  offset: 0, 0
+  index: -1
+Face_Smile
+  rotate: false
+  xy: 350, 422
+  size: 119, 115
+  orig: 119, 116
+  offset: 0, 1
+  index: -1
+Far_L_Arm_Shadow
+  rotate: false
+  xy: 110, 80
+  size: 44, 62
+  orig: 45, 62
+  offset: 0, 0
+  index: -1
+Far_L_Shoulder_Shadow
+  rotate: true
+  xy: 215, 8
+  size: 40, 55
+  orig: 41, 55
+  offset: 0, 0
+  index: -1
+Googles
+  rotate: false
+  xy: 2, 432
+  size: 178, 105
+  orig: 180, 105
+  offset: 1, 0
+  index: -1
+Hammer
+  rotate: false
+  xy: 170, 259
+  size: 140, 102
+  orig: 141, 102
+  offset: 1, 0
+  index: -1
+Head
+  rotate: false
+  xy: 182, 363
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+Head_Red
+  rotate: false
+  xy: 2, 256
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+L_Angry
+  rotate: true
+  xy: 126, 9
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+L_Arm
+  rotate: false
+  xy: 276, 87
+  size: 32, 50
+  orig: 32, 50
+  offset: 0, 0
+  index: -1
+L_Ear
+  rotate: true
+  xy: 426, 33
+  size: 91, 66
+  orig: 92, 67
+  offset: 1, 0
+  index: -1
+L_Ear_Red
+  rotate: true
+  xy: 471, 440
+  size: 97, 66
+  orig: 97, 67
+  offset: 0, 0
+  index: -1
+L_Eye_Black
+  rotate: false
+  xy: 272, 16
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+L_Eye_Black_Min
+  rotate: false
+  xy: 508, 425
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+L_Foot
+  rotate: true
+  xy: 471, 422
+  size: 16, 19
+  orig: 19, 19
+  offset: 3, 0
+  index: -1
+L_Foot_Shadow
+  rotate: false
+  xy: 279, 169
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+L_Leg
+  rotate: true
+  xy: 279, 150
+  size: 17, 29
+  orig: 17, 29
+  offset: 0, 0
+  index: -1
+L_Leg_Shadow
+  rotate: true
+  xy: 485, 243
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+L_Shoulder
+  rotate: true
+  xy: 450, 127
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+Mouth_Nhan
+  rotate: true
+  xy: 279, 202
+  size: 55, 31
+  orig: 55, 33
+  offset: 0, 1
+  index: -1
+Mouth_Red
+  rotate: true
+  xy: 486, 368
+  size: 52, 38
+  orig: 53, 38
+  offset: 0, 0
+  index: -1
+R_Angry
+  rotate: true
+  xy: 104, 4
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+R_Arm
+  rotate: true
+  xy: 433, 242
+  size: 30, 50
+  orig: 32, 52
+  offset: 1, 1
+  index: -1
+R_Ear
+  rotate: true
+  xy: 350, 364
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+R_Ear_Red
+  rotate: true
+  xy: 418, 364
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+R_Eye_Black
+  rotate: true
+  xy: 426, 7
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+R_Eye_Black_Min
+  rotate: true
+  xy: 492, 425
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+R_Leg_Shadow
+  rotate: true
+  xy: 407, 126
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+R_Shoulder
+  rotate: false
+  xy: 276, 43
+  size: 32, 42
+  orig: 32, 42
+  offset: 0, 0
+  index: -1
+xo_nuoc
+  rotate: true
+  xy: 310, 29
+  size: 87, 114
+  orig: 87, 114
+  offset: 0, 0
+  index: -1
